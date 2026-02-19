@@ -1,0 +1,19 @@
+# Hub & Spoke Microservices
+# Ignorer les dépendances et fichiers générés
+
+# Symfony
+auth-service/vendor/
+auth-service/var/
+auth-service/config/jwt/*.pem
+
+# .NET
+crm-service/bin/
+crm-service/obj/
+
+# Docker volumes
+*.db-data
+
+# IDE
+.idea/
+.vscode/
+*.swp
