@@ -1,0 +1,17 @@
+# =============================================================================
+# Services - Auto-wiring et auto-configuration de Symfony
+# =============================================================================
+
+services:
+    # Configuration par défaut pour les services de ce fichier
+    _defaults:
+        autowire: true        # Injection automatique des dépendances
+        autoconfigure: true   # Enregistrement automatique des services
+
+    # Enregistrer toutes les classes dans src/ comme services
+    App\:
+        resource: '../src/'
+        exclude:
+            - '../src/DependencyInjection/'
+            - '../src/Entity/'
+            - '../src/Kernel.php'
